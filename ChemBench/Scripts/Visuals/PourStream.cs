@@ -20,6 +20,7 @@ namespace ChemBench
         {
             if (mat == null) Awake();
             line.enabled = true;
+            if (line.positionCount != Points) line.positionCount = Points;
             mat.SetColor(ChemMaterials.ColorId, colour);
             float w = Mathf.Clamp(0.0015f + flowMlPerSec * 0.00012f, 0.0015f, 0.009f) * ChemBenchApp.S;
             line.startWidth = w;
