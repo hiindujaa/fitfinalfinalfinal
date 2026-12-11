@@ -1,0 +1,233 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5630995200892352514
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3549859835130788912}
+  - component: {fileID: 3433478125114153463}
+  - component: {fileID: 8897573148469768384}
+  - component: {fileID: 248162217469380800}
+  - component: {fileID: 9009251637642226673}
+  - component: {fileID: 3389901651766443326}
+  - component: {fileID: 5051206979633617965}
+  - component: {fileID: 4159975695889226846}
+  - component: {fileID: 6216986501891992281}
+  m_Layer: 0
+  m_Name: Dropper bottle
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3549859835130788912
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5630995200892352514}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0, y: -0, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4013001342510466504}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &3433478125114153463
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5630995200892352514}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.04, y: 0.075, z: 0.04}
+  m_Center: {x: 0, y: 0.035, z: 0}
+--- !u!114 &8897573148469768384
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5630995200892352514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5498e883e1428adaabd2529672b04990, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChemBench.Vessel
+  displayName: Beaker
+  innerProfile:
+  - {x: 0, y: 0}
+  - {x: 0.016, y: 0.045}
+  - {x: 0.005, y: 0.068}
+  canReceive: 1
+  catchRadius: 0.03
+--- !u!114 &248162217469380800
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5630995200892352514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65ffe637ba7647ac5b33a9694e87e6ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChemBench.LiquidVisual
+  liquidRenderer: {fileID: 3255535684613036250}
+  showBubbles: 1
+  flashFadeSeconds: 1.4
+--- !u!114 &9009251637642226673
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5630995200892352514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4772db895deb38ffd8233ad33045dd9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChemBench.Pourable
+  style: 1
+  dropVolumeMl: 0.1
+  pourRadius: 0.016
+  maxFlowMlPerSec: 120
+  stream: {fileID: 0}
+--- !u!114 &3389901651766443326
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5630995200892352514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87309ce4ec901d8183b234fd1bcd862f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChemBench.Grabbable
+  footprintRadius: 0.018
+--- !u!114 &5051206979633617965
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5630995200892352514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 357bf4ead58fa01c31a1ba0ade1359ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChemBench.BlobShadow
+  shadow: {fileID: 4376819337848321401, guid: 05bae0cf80ac4d547ba60b4ac8725c99, type: 3}
+  maxAlpha: 0.32
+--- !u!114 &4159975695889226846
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5630995200892352514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42be42ad1d021cf19fbbef9e89a0bf0b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChemBench.StartingContents
+  fills: []
+--- !u!114 &6216986501891992281
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5630995200892352514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d47f4774041c3c4cf380ae430206d1a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChemBench.ResetToStart
+--- !u!1001 &3517930507096770296
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 3549859835130788912}
+    m_Modifications:
+    - target: {fileID: 532331156323156784, guid: 4e8a05a916ae6f44aaec3c5b308c2322, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 532331156323156784, guid: 4e8a05a916ae6f44aaec3c5b308c2322, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.095
+      objectReference: {fileID: 0}
+    - target: {fileID: 532331156323156784, guid: 4e8a05a916ae6f44aaec3c5b308c2322, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 532331156323156784, guid: 4e8a05a916ae6f44aaec3c5b308c2322, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 532331156323156784, guid: 4e8a05a916ae6f44aaec3c5b308c2322, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 532331156323156784, guid: 4e8a05a916ae6f44aaec3c5b308c2322, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 532331156323156784, guid: 4e8a05a916ae6f44aaec3c5b308c2322, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 532331156323156784, guid: 4e8a05a916ae6f44aaec3c5b308c2322, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 532331156323156784, guid: 4e8a05a916ae6f44aaec3c5b308c2322, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 532331156323156784, guid: 4e8a05a916ae6f44aaec3c5b308c2322, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2397152875915481560, guid: 4e8a05a916ae6f44aaec3c5b308c2322, type: 3}
+      propertyPath: m_Name
+      value: Dropper Bottle Model
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 4e8a05a916ae6f44aaec3c5b308c2322, type: 3}
+--- !u!23 &3255535684613036250 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 2161674343140335138, guid: 4e8a05a916ae6f44aaec3c5b308c2322, type: 3}
+  m_PrefabInstance: {fileID: 3517930507096770296}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4013001342510466504 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 532331156323156784, guid: 4e8a05a916ae6f44aaec3c5b308c2322, type: 3}
+  m_PrefabInstance: {fileID: 3517930507096770296}
+  m_PrefabAsset: {fileID: 0}

@@ -1,0 +1,84 @@
+{
+  "species": [
+    { "id": "Na+",   "name": "sodium ion",    "charge": 1,  "kind": "ion", "flameColour": [1.0, 0.78, 0.15, 1] },
+    { "id": "K+",    "name": "potassium ion", "charge": 1,  "kind": "ion", "flameColour": [0.72, 0.45, 1.0, 1] },
+    { "id": "Li+",   "name": "lithium ion",   "charge": 1,  "kind": "ion", "flameColour": [0.95, 0.1, 0.25, 1] },
+    { "id": "Ca2+",  "name": "calcium ion",   "charge": 2,  "kind": "ion", "flameColour": [1.0, 0.38, 0.12, 1] },
+    { "id": "Ba2+",  "name": "barium ion",    "charge": 2,  "kind": "ion", "flameColour": [0.6, 0.95, 0.35, 1] },
+    { "id": "Cu2+",  "name": "copper(II) ion","charge": 2,  "colourName": "blue", "kind": "ion", "colour": [0.05, 0.4, 0.95, 0.85], "colourStrength": 2.5, "flameColour": [0.1, 0.9, 0.55, 1] },
+    { "id": "Fe3+",  "name": "iron(III) ion", "charge": 3,  "colourName": "yellow-orange", "kind": "ion", "colour": [0.9, 0.6, 0.12, 0.6], "colourStrength": 8 },
+    { "id": "Mg2+",  "name": "magnesium ion", "charge": 2,  "kind": "ion" },
+    { "id": "Ag+",   "name": "silver ion",    "charge": 1,  "kind": "ion" },
+    { "id": "Cl-",   "name": "chloride ion",  "charge": -1, "kind": "ion" },
+    { "id": "NO3-",  "name": "nitrate ion",   "charge": -1, "kind": "ion" },
+    { "id": "SO4 2-","name": "sulfate ion",   "charge": -2, "kind": "ion" },
+
+    { "id": "CH3COOH", "name": "ethanoic acid", "charge": 0, "kind": "weakAcid", "ka": 1.8e-5 },
+    { "id": "NH3",     "name": "ammonia",       "charge": 0, "kind": "weakBase", "ka": 5.6e-10 },
+
+    { "id": "phenolphthalein", "name": "phenolphthalein", "charge": 0, "kind": "indicator" },
+    { "id": "methyl orange",   "name": "methyl orange",   "charge": 0, "kind": "indicator" },
+    { "id": "universal",       "name": "universal indicator", "charge": 0, "kind": "indicator" },
+
+    { "id": "AgCl(s)",    "name": "silver chloride",     "charge": 0, "colourName": "white", "kind": "solid", "colour": [0.97, 0.97, 0.95, 1] },
+    { "id": "BaSO4(s)",   "name": "barium sulfate",      "charge": 0, "colourName": "white", "kind": "solid", "colour": [1.0, 1.0, 1.0, 1] },
+    { "id": "Cu(OH)2(s)", "name": "copper(II) hydroxide","charge": 0, "colourName": "pale blue", "kind": "solid", "colour": [0.35, 0.65, 0.95, 1] },
+    { "id": "Fe(OH)3(s)", "name": "iron(III) hydroxide", "charge": 0, "colourName": "rusty brown", "kind": "solid", "colour": [0.6, 0.3, 0.1, 1] },
+    { "id": "Ag2O(s)",    "name": "silver oxide",        "charge": 0, "colourName": "dark brown", "kind": "solid", "colour": [0.3, 0.22, 0.15, 1] },
+    { "id": "Mg(OH)2(s)", "name": "magnesium hydroxide", "charge": 0, "colourName": "white", "kind": "solid", "colour": [0.96, 0.96, 0.96, 1] },
+
+    { "id": "Mg(s)", "name": "magnesium ribbon", "charge": 0, "colourName": "grey", "kind": "metal", "settles": true, "colour": [0.75, 0.75, 0.78, 1] }
+  ],
+
+  "substances": [
+    { "id": "water",   "name": "Distilled water",      "formula": "H2O" },
+    { "id": "HCl",     "name": "Hydrochloric acid",    "formula": "HCl",     "components": [ { "species": "Cl-", "n": 1 } ] },
+    { "id": "NaOH",    "name": "Sodium hydroxide",     "formula": "NaOH",    "components": [ { "species": "Na+", "n": 1 } ] },
+    { "id": "CH3COOH", "name": "Ethanoic acid",        "formula": "CH3COOH", "components": [ { "species": "CH3COOH", "n": 1 } ] },
+    { "id": "NH3",     "name": "Ammonia solution",     "formula": "NH3",     "components": [ { "species": "NH3", "n": 1 } ] },
+    { "id": "H2SO4",   "name": "Sulfuric acid",        "formula": "H2SO4",   "components": [ { "species": "SO4 2-", "n": 1 } ] },
+    { "id": "NaCl",    "name": "Sodium chloride",      "formula": "NaCl",    "components": [ { "species": "Na+", "n": 1 }, { "species": "Cl-", "n": 1 } ] },
+    { "id": "KCl",     "name": "Potassium chloride",   "formula": "KCl",     "components": [ { "species": "K+", "n": 1 }, { "species": "Cl-", "n": 1 } ] },
+    { "id": "LiCl",    "name": "Lithium chloride",     "formula": "LiCl",    "components": [ { "species": "Li+", "n": 1 }, { "species": "Cl-", "n": 1 } ] },
+    { "id": "CaCl2",   "name": "Calcium chloride",     "formula": "CaCl2",   "components": [ { "species": "Ca2+", "n": 1 }, { "species": "Cl-", "n": 2 } ] },
+    { "id": "CuSO4",   "name": "Copper(II) sulfate",   "formula": "CuSO4",   "components": [ { "species": "Cu2+", "n": 1 }, { "species": "SO4 2-", "n": 1 } ] },
+    { "id": "AgNO3",   "name": "Silver nitrate",       "formula": "AgNO3",   "components": [ { "species": "Ag+", "n": 1 }, { "species": "NO3-", "n": 1 } ] },
+    { "id": "BaCl2",   "name": "Barium chloride",      "formula": "BaCl2",   "components": [ { "species": "Ba2+", "n": 1 }, { "species": "Cl-", "n": 2 } ] },
+    { "id": "FeCl3",   "name": "Iron(III) chloride",   "formula": "FeCl3",   "components": [ { "species": "Fe3+", "n": 1 }, { "species": "Cl-", "n": 3 } ] },
+    { "id": "Na2SO4",  "name": "Sodium sulfate",       "formula": "Na2SO4",  "components": [ { "species": "Na+", "n": 2 }, { "species": "SO4 2-", "n": 1 } ] },
+    { "id": "phenolphthalein", "name": "Phenolphthalein indicator", "formula": "phth", "components": [ { "species": "phenolphthalein", "n": 1 } ] },
+    { "id": "methyl orange",   "name": "Methyl orange indicator",   "formula": "MO",   "components": [ { "species": "methyl orange", "n": 1 } ] },
+    { "id": "universal",       "name": "Universal indicator",       "formula": "UI",   "components": [ { "species": "universal", "n": 1 } ] }
+  ],
+
+  "precipitations": [
+    { "cation": "Ag+",  "a": 1, "anion": "Cl-",    "b": 1, "ksp": 1.8e-10, "product": "AgCl(s)" },
+    { "cation": "Ba2+", "a": 1, "anion": "SO4 2-", "b": 1, "ksp": 1.1e-10, "product": "BaSO4(s)" },
+    { "cation": "Cu2+", "a": 1, "anion": "OH-",    "b": 2, "ksp": 2.2e-20, "product": "Cu(OH)2(s)" },
+    { "cation": "Fe3+", "a": 1, "anion": "OH-",    "b": 3, "ksp": 2.8e-39, "product": "Fe(OH)3(s)" },
+    { "cation": "Ag+",  "a": 1, "anion": "OH-",    "b": 1, "ksp": 2.0e-8,  "product": "Ag2O(s)" },
+    { "cation": "Mg2+", "a": 1, "anion": "OH-",    "b": 2, "ksp": 5.6e-12, "product": "Mg(OH)2(s)" }
+  ],
+
+  "metalAcid": [
+    { "metal": "Mg(s)", "ion": "Mg2+", "rate": 1.2e-4, "refMoles": 0.001, "dH": -466850, "gas": "H2" }
+  ],
+
+  "indicators": [
+    { "species": "phenolphthalein", "strength": 40000, "stops": [
+      { "pH": 8.0,  "colour": [1, 1, 1, 0] },
+      { "pH": 8.8,  "colour": [1.0, 0.45, 0.75, 0.65] },
+      { "pH": 10.0, "colour": [0.9, 0.05, 0.55, 0.95] } ] },
+    { "species": "methyl orange", "strength": 40000, "stops": [
+      { "pH": 3.1, "colour": [0.9, 0.15, 0.1, 0.75] },
+      { "pH": 4.4, "colour": [1.0, 0.75, 0.1, 0.65] } ] },
+    { "species": "universal", "strength": 20000, "stops": [
+      { "pH": 1,  "colour": [0.85, 0.05, 0.1, 0.8] },
+      { "pH": 3,  "colour": [1.0, 0.45, 0.05, 0.8] },
+      { "pH": 5,  "colour": [1.0, 0.85, 0.1, 0.8] },
+      { "pH": 7,  "colour": [0.2, 0.75, 0.2, 0.8] },
+      { "pH": 9,  "colour": [0.1, 0.45, 0.9, 0.8] },
+      { "pH": 11, "colour": [0.3, 0.2, 0.75, 0.8] },
+      { "pH": 13, "colour": [0.5, 0.1, 0.6, 0.85] } ] }
+  ]
+}
